@@ -1,0 +1,44 @@
+/* assets/css/style.css */
+body {
+  padding-top: 80px;
+  font-family: "Poppins", sans-serif;
+}
+.hero {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 248, 230, 0.9),
+    rgba(255, 239, 230, 0.9)
+  );
+  border-radius: 8px;
+  padding: 40px;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* menu page */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+.card-title {
+  color: #333;
+  font-weight: 600;
+}
+
+table img {
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.card {
+  border-radius: 10px;
+}
+.btn-primary {
+  background-color: #ff7b00;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #e56e00;
+}
